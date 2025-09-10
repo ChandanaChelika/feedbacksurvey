@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Fridge Feedback</title>
+  <link rel="icon" href="favicon.webp" type="image/x-icon">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Fridge</h1>
+    <p class="subtitle">Share your experience with your refrigerator.</p>
+    <form class="feedback-form">
+      <label for="nameF">Your name</label>
+      <input id="nameF" type="text" name="name" required>
+      <label for="emailF">Email</label>
+      <input id="emailF" type="email" name="email" required>
+
+      <label>Cooling performance satisfaction</label>
+      <div class="options">
+        <input id="cool-ex" type="radio" name="cooling" value="Excellent"><label for="cool-ex">Excellent</label>
+        <input id="cool-good" type="radio" name="cooling" value="Good"><label for="cool-good">Good</label>
+        <input id="cool-av" type="radio" name="cooling" value="Average"><label for="cool-av">Average</label>
+        <input id="cool-poor" type="radio" name="cooling" value="Poor"><label for="cool-poor">Poor</label>
+      </div>
+
+      <label for="ratingF">Rate overall (1-5)</label>
+      <div class="options">
+        <input id="fr1" type="radio" name="rating" value="1"><label for="fr1">1</label>
+        <input id="fr2" type="radio" name="rating" value="2"><label for="fr2">2</label>
+        <input id="fr3" type="radio" name="rating" value="3"><label for="fr3">3</label>
+        <input id="fr4" type="radio" name="rating" value="4"><label for="fr4">4</label>
+        <input id="fr5" type="radio" name="rating" value="5"><label for="fr5">5</label>
+      </div>
+
+      <div class="reason-box">
+        <label for="reasonF">If low rating, please explain</label>
+        <textarea id="reasonF" name="reason" rows="3"></textarea>
+      </div>
+
+      <label for="spaceF">Storage space satisfaction</label>
+      <select id="spaceF" name="space">
+        <option>Excellent</option>
+        <option>Good</option>
+        <option>Average</option>
+        <option>Poor</option>
+      </select>
+
+      <label for="commentsF">Additional comments</label>
+      <textarea id="commentsF" name="comments" rows="4"></textarea>
+
+      <div class="buttons">
+        <button type="submit" class="submit-btn">Submit</button>
+        <button type="reset" class="reset-btn">Reset</button>
+      </div>
+    </form>
+
+    <a href="product.html" class="back-link">← Back to Products</a>
+  </div>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Government School Feedback</title>
+  <link rel="icon" href="favicon.webp" type="image/x-icon">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Government School</h1>
+    <p class="subtitle">We value your feedback. Please share your experience.</p>
+    <form class="feedback-form">
+      <label for="nameG">Your name</label>
+      <input id="nameG" type="text" name="name" required>
+      <label for="emailG">Email</label>
+      <input id="emailG" type="email" name="email" required>
+
+      <label>Teaching quality</label>
+      <div class="options">
+        <input id="teach-ex" type="radio" name="teaching" value="Excellent"><label for="teach-ex">Excellent</label>
+        <input id="teach-good" type="radio" name="teaching" value="Good"><label for="teach-good">Good</label>
+        <input id="teach-av" type="radio" name="teaching" value="Average"><label for="teach-av">Average</label>
+        <input id="teach-poor" type="radio" name="teaching" value="Poor"><label for="teach-poor">Poor</label>
+      </div>
+
+      <label for="ratingG">Rate overall (1-5)</label>
+      <div class="options">
+        <input id="gr1" type="radio" name="rating" value="1"><label for="gr1">1</label>
+        <input id="gr2" type="radio" name="rating" value="2"><label for="gr2">2</label>
+        <input id="gr3" type="radio" name="rating" value="3"><label for="gr3">3</label>
+        <input id="gr4" type="radio" name="rating" value="4"><label for="gr4">4</label>
+        <input id="gr5" type="radio" name="rating" value="5"><label for="gr5">5</label>
+      </div>
+
+      <div class="reason-box">
+        <label for="reasonG">If low rating, please explain</label>
+        <textarea id="reasonG" name="reason" rows="3"></textarea>
+      </div>
+
+      <label for="infrastructure">Infrastructure</label>
+      <select id="infrastructure" name="infrastructure">
+        <option>Excellent</option>
+        <option>Good</option>
+        <option>Average</option>
+        <option>Poor</option>
+      </select>
+
+      <label for="commentsG">Additional comments</label>
+      <textarea id="commentsG" name="comments" rows="4"></textarea>
+
+      <div class="buttons">
+        <button type="submit" class="submit-btn">Submit</button>
+        <button type="reset" class="reset-btn">Reset</button>
+      </div>
+    </form>
+    <a href="school.html" class="back-link">← Back to Schools</a>
+  </div>
+</body>
+</html>

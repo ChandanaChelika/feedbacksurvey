@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Private School Feedback</title>
+  <link rel="icon" href="../favicon.webp" type="image/x-icon">
+  <link rel="stylesheet" href="../style.css">
+  <script src="../script.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Private School</h1>
+    <p class="subtitle">We value your feedback about our private school.</p>
+
+    <form class="feedback-form">
+      <label for="nameP">Your name</label>
+      <input id="nameP" type="text" name="name" required>
+
+      <label for="emailP">Email</label>
+      <input id="emailP" type="email" name="email" required>
+
+      <label>Teaching quality</label>
+      <div class="options">
+        <input id="teachP-ex" type="radio" name="teaching" value="Excellent"><label for="teachP-ex">Excellent</label>
+        <input id="teachP-good" type="radio" name="teaching" value="Good"><label for="teachP-good">Good</label>
+        <input id="teachP-av" type="radio" name="teaching" value="Average"><label for="teachP-av">Average</label>
+        <input id="teachP-poor" type="radio" name="teaching" value="Poor"><label for="teachP-poor">Poor</label>
+      </div>
+
+      <label>Facilities</label>
+      <div class="options">
+        <input id="facP-ex" type="radio" name="facilities" value="Excellent"><label for="facP-ex">Excellent</label>
+        <input id="facP-good" type="radio" name="facilities" value="Good"><label for="facP-good">Good</label>
+        <input id="facP-av" type="radio" name="facilities" value="Average"><label for="facP-av">Average</label>
+        <input id="facP-poor" type="radio" name="facilities" value="Poor"><label for="facP-poor">Poor</label>
+      </div>
+
+      <label for="ratingP">Rate overall (1-5)</label>
+      <div class="options">
+        <input id="pr1" type="radio" name="rating" value="1"><label for="pr1">1</label>
+        <input id="pr2" type="radio" name="rating" value="2"><label for="pr2">2</label>
+        <input id="pr3" type="radio" name="rating" value="3"><label for="pr3">3</label>
+        <input id="pr4" type="radio" name="rating" value="4"><label for="pr4">4</label>
+        <input id="pr5" type="radio" name="rating" value="5"><label for="pr5">5</label>
+      </div>
+
+      <div class="reason-box">
+        <label for="reasonP">If low rating, please explain</label>
+        <textarea id="reasonP" name="reason" rows="3"></textarea>
+      </div>
+
+      <label for="commentsP">Additional comments</label>
+      <textarea id="commentsP" name="comments" rows="4"></textarea>
+
+      <div class="buttons">
+        <button type="submit" class="submit-btn">Submit</button>
+        <button type="reset" class="reset-btn">Reset</button>
+      </div>
+    </form>
+
+    <a href="school.html" class="back-link">← Back to Schools</a>
+  </div>
+</body>
+</html>

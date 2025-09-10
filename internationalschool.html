@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>International School Feedback</title>
+  <link rel="icon" href="favicon.webp" type="image/x-icon">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <h1>International School</h1>
+    <p class="subtitle">Share your feedback about our programs.</p>
+    <form class="feedback-form">
+      <label for="nameI">Your name</label>
+      <input id="nameI" type="text" name="name" required>
+      <label for="emailI">Email</label>
+      <input id="emailI" type="email" name="email" required>
+
+      <label>Curriculum satisfaction</label>
+      <div class="options">
+        <input id="cur-ex" type="radio" name="curriculum" value="Excellent"><label for="cur-ex">Excellent</label>
+        <input id="cur-good" type="radio" name="curriculum" value="Good"><label for="cur-good">Good</label>
+        <input id="cur-av" type="radio" name="curriculum" value="Average"><label for="cur-av">Average</label>
+        <input id="cur-poor" type="radio" name="curriculum" value="Poor"><label for="cur-poor">Poor</label>
+      </div>
+
+      <label for="ratingI">Rate overall (1-5)</label>
+      <div class="options">
+        <input id="ir1" type="radio" name="rating" value="1"><label for="ir1">1</label>
+        <input id="ir2" type="radio" name="rating" value="2"><label for="ir2">2</label>
+        <input id="ir3" type="radio" name="rating" value="3"><label for="ir3">3</label>
+        <input id="ir4" type="radio" name="rating" value="4"><label for="ir4">4</label>
+        <input id="ir5" type="radio" name="rating" value="5"><label for="ir5">5</label>
+      </div>
+
+      <div class="reason-box">
+        <label for="reasonI">If low rating, please explain</label>
+        <textarea id="reasonI" name="reason" rows="3"></textarea>
+      </div>
+
+      <label for="resources">Resources & Activities</label>
+      <select id="resources" name="resources">
+        <option>Excellent</option>
+        <option>Good</option>
+        <option>Average</option>
+        <option>Poor</option>
+      </select>
+
+      <label for="commentsI">Additional comments</label>
+      <textarea id="commentsI" name="comments" rows="4"></textarea>
+
+      <div class="buttons">
+        <button type="submit" class="submit-btn">Submit</button>
+        <button type="reset" class="reset-btn">Reset</button>
+      </div>
+    </form>
+    <a href="school.html" class="back-link">← Back to Schools</a>
+  </div>
+</body>
+</html>

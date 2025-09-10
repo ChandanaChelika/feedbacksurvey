@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Train Feedback</title>
+  <link rel="icon" href="favicon.webp" type="image/x-icon">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Train Feedback</h1>
+    <p class="subtitle">Share your train travel experience.</p>
+    <form class="feedback-form">
+      <label for="nameTrain">Your name</label>
+      <input id="nameTrain" type="text" name="name" required>
+
+      <label for="emailTrain">Email</label>
+      <input id="emailTrain" type="email" name="email" required>
+
+      <label>Journey comfort satisfaction</label>
+      <div class="options">
+        <input id="comfortTrain-ex" type="radio" name="comfort" value="Excellent"><label for="comfortTrain-ex">Excellent</label>
+        <input id="comfortTrain-good" type="radio" name="comfort" value="Good"><label for="comfortTrain-good">Good</label>
+        <input id="comfortTrain-av" type="radio" name="comfort" value="Average"><label for="comfortTrain-av">Average</label>
+        <input id="comfortTrain-poor" type="radio" name="comfort" value="Poor"><label for="comfortTrain-poor">Poor</label>
+      </div>
+
+      <label for="ratingTrain">Rate overall (1-5)</label>
+      <div class="options">
+        <input id="trainR1" type="radio" name="rating" value="1"><label for="trainR1">1</label>
+        <input id="trainR2" type="radio" name="rating" value="2"><label for="trainR2">2</label>
+        <input id="trainR3" type="radio" name="rating" value="3"><label for="trainR3">3</label>
+        <input id="trainR4" type="radio" name="rating" value="4"><label for="trainR4">4</label>
+        <input id="trainR5" type="radio" name="rating" value="5"><label for="trainR5">5</label>
+      </div>
+
+      <div class="reason-box">
+        <label for="reasonTrain">If low rating, please explain</label>
+        <textarea id="reasonTrain" name="reason" rows="3"></textarea>
+      </div>
+
+      <label for="serviceTrain">Service quality</label>
+      <select id="serviceTrain" name="service">
+        <option>Excellent</option>
+        <option>Good</option>
+        <option>Average</option>
+        <option>Poor</option>
+      </select>
+
+      <label for="commentsTrain">Additional comments</label>
+      <textarea id="commentsTrain" name="comments" rows="4"></textarea>
+
+      <div class="buttons">
+        <button type="submit" class="submit-btn">Submit</button>
+        <button type="reset" class="reset-btn">Reset</button>
+      </div>
+    </form>
+
+    <a href="travel.html" class="back-link">← Back to Travel</a>
+  </div>
+</body>
+</html>

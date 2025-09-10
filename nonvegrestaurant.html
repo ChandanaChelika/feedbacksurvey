@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Non-Vegetarian Restaurant Feedback</title>
+  <link rel="icon" href="favicon.webp" type="image/x-icon">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Non-Vegetarian Restaurant</h1>
+    <p class="subtitle">Share your experience at our non-vegetarian restaurant.</p>
+    <form class="feedback-form">
+      <label for="nameNV">Your name</label>
+      <input id="nameNV" type="text" name="name" required>
+      <label for="emailNV">Email</label>
+      <input id="emailNV" type="email" name="email" required>
+
+      <label>Food taste satisfaction</label>
+      <div class="options">
+        <input id="tasteNV-ex" type="radio" name="taste" value="Excellent"><label for="tasteNV-ex">Excellent</label>
+        <input id="tasteNV-good" type="radio" name="taste" value="Good"><label for="tasteNV-good">Good</label>
+        <input id="tasteNV-av" type="radio" name="taste" value="Average"><label for="tasteNV-av">Average</label>
+        <input id="tasteNV-poor" type="radio" name="taste" value="Poor"><label for="tasteNV-poor">Poor</label>
+      </div>
+
+      <label for="ratingNV">Rate overall (1-5)</label>
+      <div class="options">
+        <input id="nvr1" type="radio" name="rating" value="1"><label for="nvr1">1</label>
+        <input id="nvr2" type="radio" name="rating" value="2"><label for="nvr2">2</label>
+        <input id="nvr3" type="radio" name="rating" value="3"><label for="nvr3">3</label>
+        <input id="nvr4" type="radio" name="rating" value="4"><label for="nvr4">4</label>
+        <input id="nvr5" type="radio" name="rating" value="5"><label for="nvr5">5</label>
+      </div>
+
+      <div class="reason-box">
+        <label for="reasonNV">If low rating, please explain</label>
+        <textarea id="reasonNV" name="reason" rows="3"></textarea>
+      </div>
+
+      <label for="serviceNV">Service quality</label>
+      <select id="serviceNV" name="service">
+        <option>Excellent</option>
+        <option>Good</option>
+        <option>Average</option>
+        <option>Poor</option>
+      </select>
+
+      <label for="commentsNV">Additional comments</label>
+      <textarea id="commentsNV" name="comments" rows="4"></textarea>
+
+      <div class="buttons">
+        <button type="submit" class="submit-btn">Submit</button>
+        <button type="reset" class="reset-btn">Reset</button>
+      </div>
+    </form>
+
+    <a href="restaurant.html" class="back-link">← Back to Restaurants</a>
+  </div>
+</body>
+</html>

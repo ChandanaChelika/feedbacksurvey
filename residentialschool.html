@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Residential School Feedback</title>
+  <link rel="icon" href="favicon.webp" type="image/x-icon">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Residential School</h1>
+    <p class="subtitle">Your feedback helps us improve our boarding experience.</p>
+    <form class="feedback-form">
+      <label for="nameR">Your name</label>
+      <input id="nameR" type="text" name="name" required>
+      <label for="emailR">Email</label>
+      <input id="emailR" type="email" name="email" required>
+
+      <label>Accommodation quality</label>
+      <div class="options">
+        <input id="acc-ex" type="radio" name="accommodation" value="Excellent"><label for="acc-ex">Excellent</label>
+        <input id="acc-good" type="radio" name="accommodation" value="Good"><label for="acc-good">Good</label>
+        <input id="acc-av" type="radio" name="accommodation" value="Average"><label for="acc-av">Average</label>
+        <input id="acc-poor" type="radio" name="accommodation" value="Poor"><label for="acc-poor">Poor</label>
+      </div>
+
+      <label for="ratingR">Rate overall (1-5)</label>
+      <div class="options">
+        <input id="rr1" type="radio" name="rating" value="1"><label for="rr1">1</label>
+        <input id="rr2" type="radio" name="rating" value="2"><label for="rr2">2</label>
+        <input id="rr3" type="radio" name="rating" value="3"><label for="rr3">3</label>
+        <input id="rr4" type="radio" name="rating" value="4"><label for="rr4">4</label>
+        <input id="rr5" type="radio" name="rating" value="5"><label for="rr5">5</label>
+      </div>
+
+      <div class="reason-box">
+        <label for="reasonR">If low rating, please explain</label>
+        <textarea id="reasonR" name="reason" rows="3"></textarea>
+      </div>
+
+      <label for="meals">Meals & Dining</label>
+      <select id="meals" name="meals">
+        <option>Excellent</option>
+        <option>Good</option>
+        <option>Average</option>
+        <option>Poor</option>
+      </select>
+
+      <label for="commentsR">Additional comments</label>
+      <textarea id="commentsR" name="comments" rows="4"></textarea>
+
+      <div class="buttons">
+        <button type="submit" class="submit-btn">Submit</button>
+        <button type="reset" class="reset-btn">Reset</button>
+      </div>
+    </form>
+    <a href="school.html" class="back-link">← Back to Schools</a>
+  </div>
+</body>
+</html>

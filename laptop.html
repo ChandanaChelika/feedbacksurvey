@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Laptop Feedback</title>
+  <link rel="icon" href="favicon.webp" type="image/x-icon">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Laptop</h1>
+    <p class="subtitle">Share your experience with your laptop.</p>
+    <form class="feedback-form">
+      <label for="nameL">Your name</label>
+      <input id="nameL" type="text" name="name" required>
+      <label for="emailL">Email</label>
+      <input id="emailL" type="email" name="email" required>
+
+      <label>Performance satisfaction</label>
+      <div class="options">
+        <input id="perfL-ex" type="radio" name="performance" value="Excellent"><label for="perfL-ex">Excellent</label>
+        <input id="perfL-good" type="radio" name="performance" value="Good"><label for="perfL-good">Good</label>
+        <input id="perfL-av" type="radio" name="performance" value="Average"><label for="perfL-av">Average</label>
+        <input id="perfL-poor" type="radio" name="performance" value="Poor"><label for="perfL-poor">Poor</label>
+      </div>
+
+      <label for="ratingL">Rate overall (1-5)</label>
+      <div class="options">
+        <input id="lr1" type="radio" name="rating" value="1"><label for="lr1">1</label>
+        <input id="lr2" type="radio" name="rating" value="2"><label for="lr2">2</label>
+        <input id="lr3" type="radio" name="rating" value="3"><label for="lr3">3</label>
+        <input id="lr4" type="radio" name="rating" value="4"><label for="lr4">4</label>
+        <input id="lr5" type="radio" name="rating" value="5"><label for="lr5">5</label>
+      </div>
+
+      <div class="reason-box">
+        <label for="reasonL">If low rating, please explain</label>
+        <textarea id="reasonL" name="reason" rows="3"></textarea>
+      </div>
+
+      <label for="batteryL">Battery life satisfaction</label>
+      <select id="batteryL" name="battery">
+        <option>Excellent</option>
+        <option>Good</option>
+        <option>Average</option>
+        <option>Poor</option>
+      </select>
+
+      <label for="commentsL">Additional comments</label>
+      <textarea id="commentsL" name="comments" rows="4"></textarea>
+
+      <div class="buttons">
+        <button type="submit" class="submit-btn">Submit</button>
+        <button type="reset" class="reset-btn">Reset</button>
+      </div>
+    </form>
+
+    <a href="product.html" class="back-link">← Back to Products</a>
+  </div>
+</body>
+</html>

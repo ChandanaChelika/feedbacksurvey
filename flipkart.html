@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Flipkart Feedback</title>
+  <link rel="icon" href="favicon.webp" type="image/x-icon">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Flipkart</h1>
+    <p class="subtitle">Tell us about your shopping experience.</p>
+    <form class="feedback-form">
+      <label for="nameF">Your name</label>
+      <input id="nameF" type="text" name="name" required>
+      <label for="emailF">Email</label>
+      <input id="emailF" type="email" name="email" required>
+
+      <label>Delivery & packaging</label>
+      <div class="options">
+        <input id="del-f-ex" type="radio" name="delivery" value="Excellent"><label for="del-f-ex">Excellent</label>
+        <input id="del-f-good" type="radio" name="delivery" value="Good"><label for="del-f-good">Good</label>
+        <input id="del-f-av" type="radio" name="delivery" value="Average"><label for="del-f-av">Average</label>
+        <input id="del-f-poor" type="radio" name="delivery" value="Poor"><label for="del-f-poor">Poor</label>
+      </div>
+
+      <label for="ratingF">Rate overall (1-5)</label>
+      <div class="options">
+        <input id="fr1" type="radio" name="rating" value="1"><label for="fr1">1</label>
+        <input id="fr2" type="radio" name="rating" value="2"><label for="fr2">2</label>
+        <input id="fr3" type="radio" name="rating" value="3"><label for="fr3">3</label>
+        <input id="fr4" type="radio" name="rating" value="4"><label for="fr4">4</label>
+        <input id="fr5" type="radio" name="rating" value="5"><label for="fr5">5</label>
+      </div>
+
+      <div class="reason-box">
+        <label for="reasonF">If low rating, please explain</label>
+        <textarea id="reasonF" name="reason" rows="3"></textarea>
+      </div>
+
+      <label for="productsF">Product satisfaction</label>
+      <select id="productsF" name="products">
+        <option>Excellent</option>
+        <option>Good</option>
+        <option>Average</option>
+        <option>Poor</option>
+      </select>
+
+      <label for="commentsF">Additional comments</label>
+      <textarea id="commentsF" name="comments" rows="4"></textarea>
+
+      <div class="buttons">
+        <button type="submit" class="submit-btn">Submit</button>
+        <button type="reset" class="reset-btn">Reset</button>
+      </div>
+    </form>
+    <a href="ecommerce.html" class="back-link">← Back to Ecommerce Platforms</a>
+  </div>
+</body>
+</html>

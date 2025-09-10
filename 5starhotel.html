@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>5 Star Hotel Feedback</title>
+  <link rel="icon" href="favicon.webp" type="image/x-icon">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <h1>5 Star Hotel</h1>
+    <p class="subtitle">We’d love to hear your luxury stay experience</p>
+
+    <form class="feedback-form">
+      <label for="name5">Your Name</label>
+      <input id="name5" type="text" name="name" required>
+
+      <label for="email5">Email</label>
+      <input id="email5" type="email" name="email" required>
+
+      <label>Room Comfort</label>
+      <div class="options">
+        <input type="radio" id="rc-ex" name="comfort" value="Excellent"><label for="rc-ex">Excellent</label>
+        <input type="radio" id="rc-good" name="comfort" value="Good"><label for="rc-good">Good</label>
+        <input type="radio" id="rc-av" name="comfort" value="Average"><label for="rc-av">Average</label>
+        <input type="radio" id="rc-poor" name="comfort" value="Poor"><label for="rc-poor">Poor</label>
+      </div>
+
+      <label>Spa & Facilities</label>
+      <select name="facilities">
+        <option>Excellent</option>
+        <option>Good</option>
+        <option>Average</option>
+        <option>Poor</option>
+      </select>
+
+      <label>Rate Your Stay (1-5)</label>
+      <div class="options">
+        <input type="radio" id="r1-5s" name="rating" value="1"><label for="r1-5s">1</label>
+        <input type="radio" id="r2-5s" name="rating" value="2"><label for="r2-5s">2</label>
+        <input type="radio" id="r3-5s" name="rating" value="3"><label for="r3-5s">3</label>
+        <input type="radio" id="r4-5s" name="rating" value="4"><label for="r4-5s">4</label>
+        <input type="radio" id="r5-5s" name="rating" value="5"><label for="r5-5s">5</label>
+      </div>
+
+      <div class="reason-box">
+        <label for="reason5">If you gave a low rating, please explain</label>
+        <textarea id="reason5" name="reason" rows="3"></textarea>
+      </div>
+
+      <label for="comments5">Additional Comments</label>
+      <textarea id="comments5" name="comments" rows="4"></textarea>
+
+      <div class="buttons">
+        <button type="submit" class="submit-btn">Submit</button>
+        <button type="reset" class="reset-btn">Reset</button>
+      </div>
+    </form>
+
+    <a href="hotel.html" class="back">← Back to Hotels</a>
+  </div>
+</body>
+</html>

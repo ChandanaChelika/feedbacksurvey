@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>TV Feedback</title>
+  <link rel="icon" href="favicon.webp" type="image/x-icon">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <h1>TV</h1>
+    <p class="subtitle">Share your experience with your television.</p>
+    <form class="feedback-form">
+      <label for="nameTV">Your name</label>
+      <input id="nameTV" type="text" name="name" required>
+      <label for="emailTV">Email</label>
+      <input id="emailTV" type="email" name="email" required>
+
+      <label>Picture quality satisfaction</label>
+      <div class="options">
+        <input id="pic-ex" type="radio" name="picture" value="Excellent"><label for="pic-ex">Excellent</label>
+        <input id="pic-good" type="radio" name="picture" value="Good"><label for="pic-good">Good</label>
+        <input id="pic-av" type="radio" name="picture" value="Average"><label for="pic-av">Average</label>
+        <input id="pic-poor" type="radio" name="picture" value="Poor"><label for="pic-poor">Poor</label>
+      </div>
+
+      <label for="ratingTV">Rate overall (1-5)</label>
+      <div class="options">
+        <input id="tv1" type="radio" name="rating" value="1"><label for="tv1">1</label>
+        <input id="tv2" type="radio" name="rating" value="2"><label for="tv2">2</label>
+        <input id="tv3" type="radio" name="rating" value="3"><label for="tv3">3</label>
+        <input id="tv4" type="radio" name="rating" value="4"><label for="tv4">4</label>
+        <input id="tv5" type="radio" name="rating" value="5"><label for="tv5">5</label>
+      </div>
+
+      <div class="reason-box">
+        <label for="reasonTV">If low rating, please explain</label>
+        <textarea id="reasonTV" name="reason" rows="3"></textarea>
+      </div>
+
+      <label for="soundTV">Sound quality</label>
+      <select id="soundTV" name="sound">
+        <option>Excellent</option>
+        <option>Good</option>
+        <option>Average</option>
+        <option>Poor</option>
+      </select>
+
+      <label for="commentsTV">Additional comments</label>
+      <textarea id="commentsTV" name="comments" rows="4"></textarea>
+
+      <div class="buttons">
+        <button type="submit" class="submit-btn">Submit</button>
+        <button type="reset" class="reset-btn">Reset</button>
+      </div>
+    </form>
+
+    <a href="product.html" class="back-link">← Back to Products</a>
+  </div>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Airlines Feedback</title>
+  <link rel="icon" href="favicon.webp" type="image/x-icon">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Airlines Feedback</h1>
+    <p class="subtitle">Share your airline travel experience.</p>
+    <form class="feedback-form">
+      <label for="nameAir">Your name</label>
+      <input id="nameAir" type="text" name="name" required>
+
+      <label for="emailAir">Email</label>
+      <input id="emailAir" type="email" name="email" required>
+
+      <label>Flight comfort satisfaction</label>
+      <div class="options">
+        <input id="comfortAir-ex" type="radio" name="comfort" value="Excellent"><label for="comfortAir-ex">Excellent</label>
+        <input id="comfortAir-good" type="radio" name="comfort" value="Good"><label for="comfortAir-good">Good</label>
+        <input id="comfortAir-av" type="radio" name="comfort" value="Average"><label for="comfortAir-av">Average</label>
+        <input id="comfortAir-poor" type="radio" name="comfort" value="Poor"><label for="comfortAir-poor">Poor</label>
+      </div>
+
+      <label for="ratingAir">Rate overall (1-5)</label>
+      <div class="options">
+        <input id="airr1" type="radio" name="rating" value="1"><label for="airr1">1</label>
+        <input id="airr2" type="radio" name="rating" value="2"><label for="airr2">2</label>
+        <input id="airr3" type="radio" name="rating" value="3"><label for="airr3">3</label>
+        <input id="airr4" type="radio" name="rating" value="4"><label for="airr4">4</label>
+        <input id="airr5" type="radio" name="rating" value="5"><label for="airr5">5</label>
+      </div>
+
+      <div class="reason-box">
+        <label for="reasonAir">If low rating, please explain</label>
+        <textarea id="reasonAir" name="reason" rows="3"></textarea>
+      </div>
+
+      <label for="serviceAir">Service quality</label>
+      <select id="serviceAir" name="service">
+        <option>Excellent</option>
+        <option>Good</option>
+        <option>Average</option>
+        <option>Poor</option>
+      </select>
+
+      <label for="commentsAir">Additional comments</label>
+      <textarea id="commentsAir" name="comments" rows="4"></textarea>
+
+      <div class="buttons">
+        <button type="submit" class="submit-btn">Submit</button>
+        <button type="reset" class="reset-btn">Reset</button>
+      </div>
+    </form>
+
+    <a href="travel.html" class="back-link">← Back to Travel</a>
+  </div>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Family Restaurant Feedback</title>
+  <link rel="icon" href="favicon.webp" type="image/x-icon">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Family Restaurant</h1>
+    <p class="subtitle">Share your family dining experience with us.</p>
+    <form class="feedback-form">
+      <label for="nameFAM">Your name</label>
+      <input id="nameFAM" type="text" name="name" required>
+      <label for="emailFAM">Email</label>
+      <input id="emailFAM" type="email" name="email" required>
+
+      <label>Ambience satisfaction</label>
+      <div class="options">
+        <input id="amb-ex" type="radio" name="ambience" value="Excellent"><label for="amb-ex">Excellent</label>
+        <input id="amb-good" type="radio" name="ambience" value="Good"><label for="amb-good">Good</label>
+        <input id="amb-av" type="radio" name="ambience" value="Average"><label for="amb-av">Average</label>
+        <input id="amb-poor" type="radio" name="ambience" value="Poor"><label for="amb-poor">Poor</label>
+      </div>
+
+      <label for="ratingFAM">Rate overall (1-5)</label>
+      <div class="options">
+        <input id="famr1" type="radio" name="rating" value="1"><label for="famr1">1</label>
+        <input id="famr2" type="radio" name="rating" value="2"><label for="famr2">2</label>
+        <input id="famr3" type="radio" name="rating" value="3"><label for="famr3">3</label>
+        <input id="famr4" type="radio" name="rating" value="4"><label for="famr4">4</label>
+        <input id="famr5" type="radio" name="rating" value="5"><label for="famr5">5</label>
+      </div>
+
+      <div class="reason-box">
+        <label for="reasonFAM">If low rating, please explain</label>
+        <textarea id="reasonFAM" name="reason" rows="3"></textarea>
+      </div>
+
+      <label for="serviceFAM">Service quality</label>
+      <select id="serviceFAM" name="service">
+        <option>Excellent</option>
+        <option>Good</option>
+        <option>Average</option>
+        <option>Poor</option>
+      </select>
+
+      <label for="commentsFAM">Additional comments</label>
+      <textarea id="commentsFAM" name="comments" rows="4"></textarea>
+
+      <div class="buttons">
+        <button type="submit" class="submit-btn">Submit</button>
+        <button type="reset" class="reset-btn">Reset</button>
+      </div>
+    </form>
+
+    <a href="restaurant.html" class="back-link">← Back to Restaurants</a>
+  </div>
+</body>
+</html>

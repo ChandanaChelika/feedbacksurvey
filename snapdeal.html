@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Snapdeal Feedback</title>
+  <link rel="icon" href="favicon.webp" type="image/x-icon">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Snapdeal</h1>
+    <p class="subtitle">Provide your feedback on your Snapdeal shopping experience.</p>
+    <form class="feedback-form">
+      <label for="nameSD">Your name</label>
+      <input id="nameSD" type="text" name="name" required>
+
+      <label for="emailSD">Email</label>
+      <input id="emailSD" type="email" name="email" required>
+
+      <label>Shopping experience</label>
+      <div class="options">
+        <input id="os-ex" type="radio" name="experience" value="Excellent"><label for="os-ex">Excellent</label>
+        <input id="os-good" type="radio" name="experience" value="Good"><label for="os-good">Good</label>
+        <input id="os-av" type="radio" name="experience" value="Average"><label for="os-av">Average</label>
+        <input id="os-poor" type="radio" name="experience" value="Poor"><label for="os-poor">Poor</label>
+      </div>
+
+      <label for="ratingSD">Rate overall (1-5)</label>
+      <div class="options">
+        <input id="sd1" type="radio" name="rating" value="1"><label for="sd1">1</label>
+        <input id="sd2" type="radio" name="rating" value="2"><label for="sd2">2</label>
+        <input id="sd3" type="radio" name="rating" value="3"><label for="sd3">3</label>
+        <input id="sd4" type="radio" name="rating" value="4"><label for="sd4">4</label>
+        <input id="sd5" type="radio" name="rating" value="5"><label for="sd5">5</label>
+      </div>
+
+      <div class="reason-box">
+        <label for="reasonSD">If low rating, please explain</label>
+        <textarea id="reasonSD" name="reason" rows="3"></textarea>
+      </div>
+
+      <label for="deliverySD">Delivery service</label>
+      <select id="deliverySD" name="delivery">
+        <option>Excellent</option>
+        <option>Good</option>
+        <option>Average</option>
+        <option>Poor</option>
+      </select>
+
+      <label for="commentsSD">Additional comments</label>
+      <textarea id="commentsSD" name="comments" rows="4"></textarea>
+
+      <div class="buttons">
+        <button type="submit" class="submit-btn">Submit</button>
+        <button type="reset" class="reset-btn">Reset</button>
+      </div>
+    </form>
+
+    <a href="ecommerce.html" class="back-link">← Back to Ecommerce Platforms</a>
+  </div>
+</body>
+</html>

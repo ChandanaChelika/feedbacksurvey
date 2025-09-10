@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Indian Hotel Feedback</title>
+  <link rel="icon" href="favicon.webp" type="image/x-icon">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Indian Hotel</h1>
+    <p class="subtitle">Share your experience of Indian hospitality</p>
+
+    <form class="feedback-form">
+      <label for="nameI">Your Name</label>
+      <input id="nameI" type="text" name="name" required>
+
+      <label for="emailI">Email</label>
+      <input id="emailI" type="email" name="email" required>
+
+      <label>Traditional Food Quality</label>
+      <div class="options">
+        <input type="radio" id="food-exI" name="food" value="Excellent"><label for="food-exI">Excellent</label>
+        <input type="radio" id="food-goodI" name="food" value="Good"><label for="food-goodI">Good</label>
+        <input type="radio" id="food-avI" name="food" value="Average"><label for="food-avI">Average</label>
+        <input type="radio" id="food-poorI" name="food" value="Poor"><label for="food-poorI">Poor</label>
+      </div>
+
+      <label>Hospitality & Culture</label>
+      <select name="hospitality">
+        <option>Excellent</option>
+        <option>Good</option>
+        <option>Average</option>
+        <option>Poor</option>
+      </select>
+
+      <label>Rate Your Stay (1-5)</label>
+      <div class="options">
+        <input type="radio" id="ri1" name="rating" value="1"><label for="ri1">1</label>
+        <input type="radio" id="ri2" name="rating" value="2"><label for="ri2">2</label>
+        <input type="radio" id="ri3" name="rating" value="3"><label for="ri3">3</label>
+        <input type="radio" id="ri4" name="rating" value="4"><label for="ri4">4</label>
+        <input type="radio" id="ri5" name="rating" value="5"><label for="ri5">5</label>
+      </div>
+
+      <div class="reason-box">
+        <label for="reasonI">If you gave a low rating, please explain</label>
+        <textarea id="reasonI" name="reason" rows="3"></textarea>
+      </div>
+
+      <label for="commentsI">Additional Comments</label>
+      <textarea id="commentsI" name="comments" rows="4"></textarea>
+
+      <div class="buttons">
+        <button type="submit" class="submit-btn">Submit</button>
+        <button type="reset" class="reset-btn">Reset</button>
+      </div>
+    </form>
+
+    <a href="hotel.html" class="back">← Back to Hotels</a>
+  </div>
+</body>
+</html>

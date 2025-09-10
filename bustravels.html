@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Bus Feedback</title>
+  <link rel="icon" href="favicon.webp" type="image/x-icon">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Bus Feedback</h1>
+    <p class="subtitle">Share your bus travel experience.</p>
+    <form class="feedback-form">
+      <label for="nameBus">Your name</label>
+      <input id="nameBus" type="text" name="name" required>
+
+      <label for="emailBus">Email</label>
+      <input id="emailBus" type="email" name="email" required>
+
+      <label>Bus comfort satisfaction</label>
+      <div class="options">
+        <input id="comfortBus-ex" type="radio" name="comfort" value="Excellent"><label for="comfortBus-ex">Excellent</label>
+        <input id="comfortBus-good" type="radio" name="comfort" value="Good"><label for="comfortBus-good">Good</label>
+        <input id="comfortBus-av" type="radio" name="comfort" value="Average"><label for="comfortBus-av">Average</label>
+        <input id="comfortBus-poor" type="radio" name="comfort" value="Poor"><label for="comfortBus-poor">Poor</label>
+      </div>
+
+      <label for="ratingBus">Rate overall (1-5)</label>
+      <div class="options">
+        <input id="busR1" type="radio" name="rating" value="1"><label for="busR1">1</label>
+        <input id="busR2" type="radio" name="rating" value="2"><label for="busR2">2</label>
+        <input id="busR3" type="radio" name="rating" value="3"><label for="busR3">3</label>
+        <input id="busR4" type="radio" name="rating" value="4"><label for="busR4">4</label>
+        <input id="busR5" type="radio" name="rating" value="5"><label for="busR5">5</label>
+      </div>
+
+      <div class="reason-box">
+        <label for="reasonBus">If low rating, please explain</label>
+        <textarea id="reasonBus" name="reason" rows="3"></textarea>
+      </div>
+
+      <label for="serviceBus">Service quality</label>
+      <select id="serviceBus" name="service">
+        <option>Excellent</option>
+        <option>Good</option>
+        <option>Average</option>
+        <option>Poor</option>
+      </select>
+
+      <label for="commentsBus">Additional comments</label>
+      <textarea id="commentsBus" name="comments" rows="4"></textarea>
+
+      <div class="buttons">
+        <button type="submit" class="submit-btn">Submit</button>
+        <button type="reset" class="reset-btn">Reset</button>
+      </div>
+    </form>
+
+    <a href="travel.html" class="back-link">← Back to Travel</a>
+  </div>
+</body>
+</html>

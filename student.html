@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Feedback</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="favicon.webp">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <form id="studentForm">
+    <h2>Student Feedback</h2>
+    <label for="name">Name</label>
+    <input type="text" id="name" required>
+
+    <label for="roll">Roll Number</label>
+    <input type="text" id="roll" required>
+
+    <label>Course Quality</label>
+    <select>
+      <option>Excellent</option>
+      <option>Good</option>
+      <option>Average</option>
+      <option>Poor</option>
+    </select>
+
+    <label>Faculty Support</label>
+    <input type="radio" name="faculty" value="Helpful">Helpful
+    <input type="radio" name="faculty" value="Not Helpful">Not Helpful
+
+    <label>Rate Institution</label>
+    <input type="radio" name="rating" value="1" onclick="validateForm('studentForm')">1
+    <input type="radio" name="rating" value="2" onclick="validateForm('studentForm')">2
+    <input type="radio" name="rating" value="3" onclick="validateForm('studentForm')">3
+    <input type="radio" name="rating" value="4" onclick="validateForm('studentForm')">4
+    <input type="radio" name="rating" value="5" onclick="validateForm('studentForm')">5
+
+    <div class="reason-box" style="display:none;">
+      <label for="reason">Please tell us why</label>
+      <textarea id="reason"></textarea>
+    </div>
+
+    <label for="suggestion">Suggestions</label>
+    <textarea id="suggestion"></textarea>
+
+    <button type="submit" class="submit">Submit</button>
+    <button type="reset" class="reset">Reset</button>
+    <a href="index.html" class="back-link">Back to Home</a>
+    <p style="text-align:center;margin-top:15px;">Thank you for your feedback</p>
+  </form>
+</body>
+</html>

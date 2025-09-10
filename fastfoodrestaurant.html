@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Fast Food Restaurant Feedback</title>
+  <link rel="icon" href="favicon.webp" type="image/x-icon">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Fast Food Restaurant</h1>
+    <p class="subtitle">Share your fast food dining experience.</p>
+    <form class="feedback-form">
+      <label for="nameFF">Your name</label>
+      <input id="nameFF" type="text" name="name" required>
+
+      <label for="emailFF">Email</label>
+      <input id="emailFF" type="email" name="email" required>
+
+      <label>Food taste satisfaction</label>
+      <div class="options">
+        <input id="tasteFF-ex" type="radio" name="taste" value="Excellent">
+        <label for="tasteFF-ex">Excellent</label>
+        <input id="tasteFF-good" type="radio" name="taste" value="Good">
+        <label for="tasteFF-good">Good</label>
+        <input id="tasteFF-av" type="radio" name="taste" value="Average">
+        <label for="tasteFF-av">Average</label>
+        <input id="tasteFF-poor" type="radio" name="taste" value="Poor">
+        <label for="tasteFF-poor">Poor</label>
+      </div>
+
+      <label for="ratingFF">Rate overall (1-5)</label>
+      <div class="options">
+        <input id="ffr1" type="radio" name="rating" value="1">
+        <label for="ffr1">1</label>
+        <input id="ffr2" type="radio" name="rating" value="2">
+        <label for="ffr2">2</label>
+        <input id="ffr3" type="radio" name="rating" value="3">
+        <label for="ffr3">3</label>
+        <input id="ffr4" type="radio" name="rating" value="4">
+        <label for="ffr4">4</label>
+        <input id="ffr5" type="radio" name="rating" value="5">
+        <label for="ffr5">5</label>
+      </div>
+
+      <div class="reason-box">
+        <label for="reasonFF">If low rating, please explain</label>
+        <textarea id="reasonFF" name="reason" rows="3"></textarea>
+      </div>
+
+      <label for="serviceFF">Service quality</label>
+      <select id="serviceFF" name="service">
+        <option>Excellent</option>
+        <option>Good</option>
+        <option>Average</option>
+        <option>Poor</option>
+      </select>
+
+      <label for="commentsFF">Additional comments</label>
+      <textarea id="commentsFF" name="comments" rows="4"></textarea>
+
+      <div class="buttons">
+        <button type="submit" class="submit-btn">Submit</button>
+        <button type="reset" class="reset-btn">Reset</button>
+      </div>
+    </form>
+
+    <a href="restaurant.html" class="back-link">← Back to Restaurants</a>
+  </div>
+</body>
+</html>

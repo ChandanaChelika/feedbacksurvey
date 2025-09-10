@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Vegetarian Restaurant Feedback</title>
+  <link rel="icon" href="favicon.webp" type="image/x-icon">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Vegetarian Restaurant</h1>
+    <p class="subtitle">Share your experience at our vegetarian restaurant.</p>
+    <form class="feedback-form">
+      <label for="nameV">Your name</label>
+      <input id="nameV" type="text" name="name" required>
+      <label for="emailV">Email</label>
+      <input id="emailV" type="email" name="email" required>
+
+      <label>Food taste satisfaction</label>
+      <div class="options">
+        <input id="tasteV-ex" type="radio" name="taste" value="Excellent"><label for="tasteV-ex">Excellent</label>
+        <input id="tasteV-good" type="radio" name="taste" value="Good"><label for="tasteV-good">Good</label>
+        <input id="tasteV-av" type="radio" name="taste" value="Average"><label for="tasteV-av">Average</label>
+        <input id="tasteV-poor" type="radio" name="taste" value="Poor"><label for="tasteV-poor">Poor</label>
+      </div>
+
+      <label for="ratingV">Rate overall (1-5)</label>
+      <div class="options">
+        <input id="vr1" type="radio" name="rating" value="1"><label for="vr1">1</label>
+        <input id="vr2" type="radio" name="rating" value="2"><label for="vr2">2</label>
+        <input id="vr3" type="radio" name="rating" value="3"><label for="vr3">3</label>
+        <input id="vr4" type="radio" name="rating" value="4"><label for="vr4">4</label>
+        <input id="vr5" type="radio" name="rating" value="5"><label for="vr5">5</label>
+      </div>
+
+      <div class="reason-box">
+        <label for="reasonV">If low rating, please explain</label>
+        <textarea id="reasonV" name="reason" rows="3"></textarea>
+      </div>
+
+      <label for="serviceV">Service quality</label>
+      <select id="serviceV" name="service">
+        <option>Excellent</option>
+        <option>Good</option>
+        <option>Average</option>
+        <option>Poor</option>
+      </select>
+
+      <label for="commentsV">Additional comments</label>
+      <textarea id="commentsV" name="comments" rows="4"></textarea>
+
+      <div class="buttons">
+        <button type="submit" class="submit-btn">Submit</button>
+        <button type="reset" class="reset-btn">Reset</button>
+      </div>
+    </form>
+
+    <a href="restaurant.html" class="back-link">← Back to Restaurants</a>
+  </div>
+</body>
+</html>

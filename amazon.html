@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Amazon Feedback</title>
+  <link rel="icon" href="favicon.webp" type="image/x-icon">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Amazon</h1>
+    <p class="subtitle">Share your shopping experience with us.</p>
+    <form class="feedback-form">
+      <label for="nameA">Your name</label>
+      <input id="nameA" type="text" name="name" required>
+      <label for="emailA">Email</label>
+      <input id="emailA" type="email" name="email" required>
+
+      <label>Delivery experience</label>
+      <div class="options">
+        <input id="del-ex" type="radio" name="delivery" value="Excellent"><label for="del-ex">Excellent</label>
+        <input id="del-good" type="radio" name="delivery" value="Good"><label for="del-good">Good</label>
+        <input id="del-av" type="radio" name="delivery" value="Average"><label for="del-av">Average</label>
+        <input id="del-poor" type="radio" name="delivery" value="Poor"><label for="del-poor">Poor</label>
+      </div>
+
+      <label for="ratingA">Rate overall (1-5)</label>
+      <div class="options">
+        <input id="ar1" type="radio" name="rating" value="1"><label for="ar1">1</label>
+        <input id="ar2" type="radio" name="rating" value="2"><label for="ar2">2</label>
+        <input id="ar3" type="radio" name="rating" value="3"><label for="ar3">3</label>
+        <input id="ar4" type="radio" name="rating" value="4"><label for="ar4">4</label>
+        <input id="ar5" type="radio" name="rating" value="5"><label for="ar5">5</label>
+      </div>
+
+      <div class="reason-box">
+        <label for="reasonA">If low rating, please explain</label>
+        <textarea id="reasonA" name="reason" rows="3"></textarea>
+      </div>
+
+      <label for="productsA">Product quality</label>
+      <select id="productsA" name="products">
+        <option>Excellent</option>
+        <option>Good</option>
+        <option>Average</option>
+        <option>Poor</option>
+      </select>
+
+      <label for="commentsA">Additional comments</label>
+      <textarea id="commentsA" name="comments" rows="4"></textarea>
+
+      <div class="buttons">
+        <button type="submit" class="submit-btn">Submit</button>
+        <button type="reset" class="reset-btn">Reset</button>
+      </div>
+    </form>
+    <a href="ecommerce.html" class="back-link">← Back to Ecommerce Platforms</a>
+  </div>
+</body>
+</html>

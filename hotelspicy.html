@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Spicy Hotel Feedback</title>
+  <link rel="icon" href="favicon.webp" type="image/x-icon">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Spicy Hotel</h1>
+    <p class="subtitle">Tell us about your spicy food and stay experience</p>
+
+    <form class="feedback-form">
+      <label for="nameS">Your Name</label>
+      <input id="nameS" type="text" name="name" required>
+
+      <label for="emailS">Email</label>
+      <input id="emailS" type="email" name="email" required>
+
+      <label>Spice Level Satisfaction</label>
+      <div class="options">
+        <input type="radio" id="sp-ex" name="spice" value="Excellent"><label for="sp-ex">Excellent</label>
+        <input type="radio" id="sp-good" name="spice" value="Good"><label for="sp-good">Good</label>
+        <input type="radio" id="sp-av" name="spice" value="Average"><label for="sp-av">Average</label>
+        <input type="radio" id="sp-poor" name="spice" value="Poor"><label for="sp-poor">Poor</label>
+      </div>
+
+      <label>Room Cleanliness</label>
+      <select name="cleanliness">
+        <option>Excellent</option>
+        <option>Good</option>
+        <option>Average</option>
+        <option>Poor</option>
+      </select>
+
+      <label>Rate Your Stay (1-5)</label>
+      <div class="options">
+        <input type="radio" id="rs1" name="rating" value="1"><label for="rs1">1</label>
+        <input type="radio" id="rs2" name="rating" value="2"><label for="rs2">2</label>
+        <input type="radio" id="rs3" name="rating" value="3"><label for="rs3">3</label>
+        <input type="radio" id="rs4" name="rating" value="4"><label for="rs4">4</label>
+        <input type="radio" id="rs5" name="rating" value="5"><label for="rs5">5</label>
+      </div>
+
+      <div class="reason-box">
+        <label for="reasonS">If you gave a low rating, please explain</label>
+        <textarea id="reasonS" name="reason" rows="3"></textarea>
+      </div>
+
+      <label for="commentsS">Additional Comments</label>
+      <textarea id="commentsS" name="comments" rows="4"></textarea>
+
+      <div class="buttons">
+        <button type="submit" class="submit-btn">Submit</button>
+        <button type="reset" class="reset-btn">Reset</button>
+      </div>
+    </form>
+
+    <a href="hotel.html" class="back">← Back to Hotels</a>
+  </div>
+</body>
+</html>

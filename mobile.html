@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Mobile Feedback</title>
+  <link rel="icon" href="favicon.webp" type="image/x-icon">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Mobile</h1>
+    <p class="subtitle">Share your experience with your mobile device.</p>
+    <form class="feedback-form">
+      <label for="nameM">Your name</label>
+      <input id="nameM" type="text" name="name" required>
+      <label for="emailM">Email</label>
+      <input id="emailM" type="email" name="email" required>
+
+      <label>Performance satisfaction</label>
+      <div class="options">
+        <input id="perf-ex" type="radio" name="performance" value="Excellent"><label for="perf-ex">Excellent</label>
+        <input id="perf-good" type="radio" name="performance" value="Good"><label for="perf-good">Good</label>
+        <input id="perf-av" type="radio" name="performance" value="Average"><label for="perf-av">Average</label>
+        <input id="perf-poor" type="radio" name="performance" value="Poor"><label for="perf-poor">Poor</label>
+      </div>
+
+      <label for="ratingM">Rate overall (1-5)</label>
+      <div class="options">
+        <input id="mr1" type="radio" name="rating" value="1"><label for="mr1">1</label>
+        <input id="mr2" type="radio" name="rating" value="2"><label for="mr2">2</label>
+        <input id="mr3" type="radio" name="rating" value="3"><label for="mr3">3</label>
+        <input id="mr4" type="radio" name="rating" value="4"><label for="mr4">4</label>
+        <input id="mr5" type="radio" name="rating" value="5"><label for="mr5">5</label>
+      </div>
+
+      <div class="reason-box">
+        <label for="reasonM">If low rating, please explain</label>
+        <textarea id="reasonM" name="reason" rows="3"></textarea>
+      </div>
+
+      <label for="commentsM">Additional comments</label>
+      <textarea id="commentsM" name="comments" rows="4"></textarea>
+
+      <div class="buttons">
+        <button type="submit" class="submit-btn">Submit</button>
+        <button type="reset" class="reset-btn">Reset</button>
+      </div>
+    </form>
+
+    <a href="product.html" class="back-link">← Back to Products</a>
+  </div>
+</body>
+</html>

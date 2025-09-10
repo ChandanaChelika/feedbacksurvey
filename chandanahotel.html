@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Chandana's Hotel Feedback</title>
+  <link rel="icon" href="favicon.webp" type="image/x-icon">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Chandana's Hotel</h1>
+    <p class="subtitle">Please share your valuable feedback about your stay</p>
+
+    <form class="feedback-form">
+      
+      <label for="name">Your Name</label>
+      <input id="name" type="text" name="name" required>
+
+
+      <label for="email">Email</label>
+      <input id="email" type="email" name="email" required>
+
+      
+      <label>Food Quality</label>
+      <div class="options">
+        <input type="radio" id="food-ex" name="food" value="Excellent"><label for="food-ex">Excellent</label>
+        <input type="radio" id="food-good" name="food" value="Good"><label for="food-good">Good</label>
+        <input type="radio" id="food-av" name="food" value="Average"><label for="food-av">Average</label>
+        <input type="radio" id="food-poor" name="food" value="Poor"><label for="food-poor">Poor</label>
+      </div>
+
+      
+      <label>Room Service</label>
+      <div class="options">
+        <input type="radio" id="room-ex" name="room" value="Excellent"><label for="room-ex">Excellent</label>
+        <input type="radio" id="room-good" name="room" value="Good"><label for="room-good">Good</label>
+        <input type="radio" id="room-av" name="room" value="Average"><label for="room-av">Average</label>
+        <input type="radio" id="room-poor" name="room" value="Poor"><label for="room-poor">Poor</label>
+      </div>
+
+      
+      <label>Reception Service</label>
+      <select name="reception">
+        <option>Excellent</option>
+        <option>Good</option>
+        <option>Average</option>
+        <option>Poor</option>
+      </select>
+
+      
+      <label>Rate Your Overall Stay (1-5)</label>
+      <div class="options">
+        <input type="radio" id="r1" name="rating" value="1"><label for="r1">1</label>
+        <input type="radio" id="r2" name="rating" value="2"><label for="r2">2</label>
+        <input type="radio" id="r3" name="rating" value="3"><label for="r3">3</label>
+        <input type="radio" id="r4" name="rating" value="4"><label for="r4">4</label>
+        <input type="radio" id="r5" name="rating" value="5"><label for="r5">5</label>
+      </div>
+
+     
+      <div class="reason-box">
+        <label for="reason">If you gave a low rating, please explain</label>
+        <textarea id="reason" name="reason" rows="3"></textarea>
+      </div>
+
+     
+      <label for="comments">Additional Comments</label>
+      <textarea id="comments" name="comments" rows="4"></textarea>
+
+    
+      <div class="buttons">
+        <button type="submit" class="submit-btn">Submit</button>
+        <button type="reset" class="reset-btn">Reset</button>
+      </div>
+    </form>
+
+    <a href="hotel.html" class="back">← Back to Hotels</a>
+  </div>
+</body>
+</html>
